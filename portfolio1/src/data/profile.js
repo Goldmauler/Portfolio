@@ -31,7 +31,7 @@ export const profile = {
     short: "B.Tech CSE '27",
     school: 'Amrita Vishwa Vidyapeetham, Coimbatore',
     period: 'Aug 2023 — May 2027',
-    cgpa: '7.65 / 10.0',
+    cgpa: '7.8 / 10.0',
     coursework: [
       'Data Structures & Algorithms',
       'Database Systems',
